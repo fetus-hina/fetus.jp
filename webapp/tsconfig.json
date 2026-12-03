@@ -1,8 +1,7 @@
 {
   "compilerOptions": {
     "target": "ES2017",
-    "module": "none",
-    "moduleResolution": "node",
+    "module": "preserve",
     "lib": ["ES2017", "DOM", "DOM.Iterable"],
     "types": ["jquery"],
 
@@ -20,14 +19,12 @@
     "noImplicitReturns": true,
     "noEmitOnError": true,
 
-    "esModuleInterop": false,
     "isolatedModules": false,
     "forceConsistentCasingInFileNames": true,
     "skipLibCheck": true,
     "removeComments": false,
     "newLine": "lf",
-    "preserveConstEnums": true,
-    "ignoreDeprecations": "6.0"
+    "preserveConstEnums": true
   },
   "include": [
     "resource/js/**/*.ts",
