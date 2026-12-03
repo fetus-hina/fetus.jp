@@ -224,7 +224,7 @@ jobs:
         name: 'Run license checker'
         working-directory: webapp
         run: |
-          npx license-checker-rseidelsohn --production --onlyAllow="Apache-2.0;BSD-2-Clause;BSD-3-Clause;CC-BY-3.0;CC-BY-4.0;CC0-1.0;ISC;MIT"
+          npx license-checker-rseidelsohn --production --onlyAllow="Apache-2.0;BlueOak-1.0.0;BSD-2-Clause;BSD-3-Clause;CC-BY-3.0;CC-BY-4.0;CC0-1.0;ISC;MIT"
   runMake:
     name: 'Make the app and test it (PHP ${{ matrix.env.php }})'
     strategy:
